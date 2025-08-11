@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الطلبات - حلويات العود</title>
+    <meta name="description" content="اطلبوا حلوياتكم المخصصة لمناسباتكم الخاصة.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">حلويات العود</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="creations.html">إبداعاتنا</a></li>
+                    <li><a href="concept.html">المفهوم</a></li>
+                    <li><a href="packaging.html">التغليف</a></li>
+                    <li><a href="orders.html">الطلبات</a></li>
+                    <li><a href="testimonials.html">آراء الزبائن</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="content-page container">
+            <h2 class="section-title">كيفية الطلب</h2>
+            <p class="section-subtitle">يسعدنا أن نكون جزءًا من مناسباتكم. إليكم كيفية إرسال طلبكم.</p>
+
+            <div class="order-info-grid">
+                <div class="info-box">
+                    <h3><span class="icon">🛍️</span>الحد الأدنى للطلب</h3>
+                    <p>نستقبل الطلبات بحد أدنى 10 قطع من نفس التصميم.</p>
+                </div>
+                <div class="info-box">
+                    <h3><span class="icon">⏳</span>مدة التحضير</h3>
+                    <p>يرجى إرسال طلبكم قبل 48 إلى 72 ساعة على الأقل من موعد المناسبة.</p>
+                </div>
+                <div class="info-box whatsapp-box">
+                    <h3><span class="icon">📱</span>للتواصل السريع</h3>
+                    <p>يمكنكم التواصل معنا مباشرة عبر واتساب!</p>
+                    <a href="https://wa.me/213123456789" target="_blank" class="cta-button">افتح واتساب</a>
+                </div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 4rem;">نموذج الطلب</h2>
+            <p class="section-subtitle">أو يمكنكم ملء النموذج التالي وسنقوم بالرد عليكم في أقرب وقت ممكن.</p>
+
+            <form class="order-form" action="mailto:contact@example.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label for="name">الاسم الكامل</label>
+                    <input type="text" id="name" name="الاسم" required>
+                </div>
+                <div class="form-group">
+                    <label for="event_date">تاريخ المناسبة</label>
+                    <input type="date" id="event_date" name="تاريخ المناسبة" required>
+                </div>
+                <div class="form-group">
+                    <label for="quantity">الكمية المطلوبة</label>
+                    <input type="number" id="quantity" name="الكمية" min="10" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">رسالة إضافية (اختياري)</label>
+                    <textarea id="message" name="رسالة" rows="5"></textarea>
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="cta-button">إرسال الطلب</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+             <div class="social-links">
+                <a href="#" aria-label="Instagram">انستغرام</a>
+                <a href="#" aria-label="WhatsApp">واتساب</a>
+            </div>
+            <div class="contact-info">
+                <p>contact@example.com</p>
+                <p>+213 123 456 789</p>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 حلويات العود. كل الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
